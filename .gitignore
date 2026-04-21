@@ -1,0 +1,10 @@
+/target
+
+*.sqlite
+
+.env
+.env.*
+
+.idea
+
+.DS_Store
